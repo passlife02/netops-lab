@@ -1,0 +1,22 @@
+{
+  "devices": [
+    {
+      "name": "core-sw1",
+      "host": "10.20.0.1",
+      "port": 23,
+      "transport": "telnet",
+      "username": "netops",
+      "password": "change-me",
+      "site": "总部机房 A01"
+    },
+    {
+      "name": "edge-sw2",
+      "host": "10.20.3.2",
+      "port": 23,
+      "transport": "telnet",
+      "username": "netops",
+      "password": "change-me",
+      "site": "车间接入 3F"
+    }
+  ]
+}
