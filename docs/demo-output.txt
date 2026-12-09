@@ -1,0 +1,27 @@
+== 第 1 次采集（变更前）==
+[OK] core-sw1     快照 #1    51 行  sha 01af0772  首次备份
+[OK] edge-sw2     快照 #2    37 行  sha 9004a42c  首次备份
+
+== 核心交换机刚被人改了配置（改 VLAN、删 NTP），第 2 次采集 ==
+[OK] core-sw1     快照 #3    50 行  sha 877393d2  2 行新增 / 3 行删除，涉及 2 个配置块
+
+== 差异 ==
+core-sw1: #1 (2026-12-09 19:33:45)  ->  #3 (2026-12-09 19:33:45)
+2 行新增 / 3 行删除，涉及 2 个配置块
+
+--- core-sw1#1
++++ core-sw1#3
+@@ (全局) @@
+-vlan batch 10 30
++vlan batch 10 20 30
+-ntp-service unicast-server 10.10.10.10
+@@ interface GigabitEthernet0/0/1 @@
+- port default vlan 10
++ port default vlan 20
+
+== 巡检报告 ==
+报告已写出：out-demo\report.md
+网页版：    out-demo\report.html
+设备 2 台，风险 16 条，合规得分 57（有风险）
+
+产物目录：C:\Users\36213\Desktop\java\_build\netops-lab\out-demo
